@@ -1,0 +1,7 @@
+__pycache__/
+models/
+*.gguf*
+*.safetensors
+*.mp4
+*.download
+*.joining

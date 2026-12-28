@@ -1,8 +1,8 @@
-Vanitas DAM 1.0.0
-Base model Wan2.1-T2V-1.3B by the Wan team at Alibaba.
-Wan GGUF quantization from samuelchristlie.
-UMT5 XXL text encoder by Google, GGUF quantization from city96.
-Wan VAE distributed by Comfy-Org.
-Upstream repositories and immutable revisions are listed in manifest.json.
-Weights are redistributed unchanged. The encoder is split for transport only.
-Vanitas supplies the packaging and suggested settings.
+Vanitas DAM 2.0.0
+Wan2.1-T2V-14B by the Wan team at Alibaba.
+Video model GGUF quantization by city96 (Q4_K_M).
+UMT5 XXL by Google, quantized by city96.
+Wan 2.1 VAE distributed by Comfy-Org.
+Immutable upstream sources, file sizes and SHA-256 checksums are listed in manifest.json.
+Vanitas packages these weights unchanged. The GGUF files are split only for transport.
+The encoder and VAE are shared with Vanitas DAM 1.0.0.
