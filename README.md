@@ -1,3 +1,25 @@
+# Vanitas DAM · Local text 1.0.0 Experimental
+
+The Qwen text CLI is experimental. Setup requires network access and a compatible CPU wheel or C++ build tools. Run in PowerShell from this directory with Python 3.10+. After setup, chat works from local files only. See [validation status](BENCHMARKS.md) before use.
+
+~~~powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+python vanitas.py setup
+python vanitas.py status
+python vanitas.py train router
+python vanitas.py chat
+python vanitas.py run "اشرحلي الفرق بين القائمة والمجموعة"
+python vanitas.py run "Add 4 and 8" --mode tool
+python vanitas.py run "Return a JSON object with key city" --mode json
+python vanitas.py benchmark
+node vanitas.mjs config
+python -m unittest
+~~~
+
+Use /exit to unload. The Windows launcher vanitas-dam.cmd accepts the same arguments. [Model card](MODEL_CARD.md) · [Training and export](TRAINING.md) · [Architecture](ARCHITECTURE.md) · [Attribution](THIRD_PARTY_NOTICES.md)
+
 # Vanitas DAM 2.0 · Wan 2.1 T2V 14B
 
 [Download the 14B weights](https://github.com/sovereignempirex-ux/vanitas-dam/releases/tag/v2.0.0) · [Manifest and checksums](manifest.json) · [Previous 1.3B release](https://github.com/sovereignempirex-ux/vanitas-dam/releases/tag/v1.0.0)

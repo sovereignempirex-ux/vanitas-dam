@@ -61,7 +61,10 @@ def generate(weights, prompt, output, *, sd_cli="sd-cli", ffmpeg="ffmpeg",
                 raise RuntimeError("Invalid MP4 output")
         # Publish atomically without replacing an existing user file.
         import os
-        os.link(video, output)
+        if os.name == "nt":
+            os.rename(video, output)  # Windows refuses an existing destination
+        else:
+            os.link(video, output)
     return output
 
 

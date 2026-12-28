@@ -5,3 +5,10 @@ models/
 *.mp4
 *.download
 *.joining
+.env*
+.venv/
+private/
+*.jsonl
+*.pt
+*.bin
+*.zip

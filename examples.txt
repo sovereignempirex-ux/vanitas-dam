@@ -1,0 +1,24 @@
+chat|يعني إيه على مهلك؟|يعني خُد وقتك وماتستعجلش.
+chat|يعني إيه بكرة بالمصري؟|بكرة يعني الغد.
+chat|ما معنى كلمة قمر بالإنجليزية؟|Moon.
+chat|ما معنى كلمة نافذة بالإنجليزية؟|Window.
+chat|Translate صباح الخير into English.|Good morning.
+chat|Translate مساء الخير into Japanese.|こんばんは。
+chat|Explain why you need a source for a claim.|A source lets readers check the evidence and its context.
+chat|مين مؤلف النص اللي عندي؟|ابعتلي النص أو عنوانه عشان أقدر أساعدك.
+code|اكتب دالة Python تجمع رقمين.|def add(a, b): return a + b
+code|اكتب دالة Python تعكس النص.|def reverse(s): return s[::-1]
+code|اكتب دالة Python تحسب طول القائمة.|def size(xs): return len(xs)
+code|Fix Python syntax in print('hi'|print('hi')
+code|Fix Python equality check x = 2 in a condition.|if x == 2: pass
+code|Write JavaScript to double x.|const double = x => 2 * x;
+code|Write JavaScript to test an array.|const isArray = x => Array.isArray(x);
+code|Explain Python list indexing.|Index 0 selects the first element. Index -1 selects the last nonempty list element.
+math|احسب حاصل ضرب 6 في 9.|6 × 9 = 54.
+math|احسب حاصل جمع 27 و15.|27 + 15 = 42.
+math|احسب ربع 100.|100 ÷ 4 = 25.
+math|معايا 12 جنيه صرفت 5 يتبقى كام؟|فاضلك 7 جنيه.
+math|معايا 30 جنيه واشتريت حاجة بعشرة، فاضل كام؟|فاضلك 20 جنيه.
+math|Solve 3x = 21.|Divide both sides by 3 to get x = 7.
+math|Solve x + 2 = 11.|Subtract 2 from each side to get x = 9.
+math|Calculate the mean of 2 and 8.|(2 + 8) / 2 = 5.
