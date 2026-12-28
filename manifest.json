@@ -8,7 +8,69 @@
       "name": "wan2.1-t2v-14b-Q4_K_M.gguf",
       "bytes": 10124581504,
       "sha256": "c9a64d612831debbac77af93744d4b5196b840bf65e9f9f5b958d03fc3baddf2",
-      "url": "https://huggingface.co/city96/Wan2.1-T2V-14B-gguf/resolve/511cbce9f475a6ca0269be901d23b125f44f5c0d/wan2.1-t2v-14b-Q4_K_M.gguf"
+      "url": "https://huggingface.co/city96/Wan2.1-T2V-14B-gguf/resolve/511cbce9f475a6ca0269be901d23b125f44f5c0d/wan2.1-t2v-14b-Q4_K_M.gguf",
+      "assets": [
+        {
+          "name": "wan2.1-t2v-14b-Q4_K_M.gguf.001",
+          "bytes": 1073741824,
+          "sha256": "9c7f307d4233cd33386c38fba623ea728aa58ad9cc68e79093fb4de4b70c6ab7",
+          "url": "https://github.com/sovereignempirex-ux/vanitas-dam/releases/download/v2.0.0/wan2.1-t2v-14b-Q4_K_M.gguf.001"
+        },
+        {
+          "name": "wan2.1-t2v-14b-Q4_K_M.gguf.002",
+          "bytes": 1073741824,
+          "sha256": "d9eb3d60f3ebd65a557ea09a1b6f404657e04c9ad5f2755fa6de76fa692ad69f",
+          "url": "https://github.com/sovereignempirex-ux/vanitas-dam/releases/download/v2.0.0/wan2.1-t2v-14b-Q4_K_M.gguf.002"
+        },
+        {
+          "name": "wan2.1-t2v-14b-Q4_K_M.gguf.003",
+          "bytes": 1073741824,
+          "sha256": "4ce2059236fea276cb81ecb0302d1b046b26848fb39e88dcf2c07d39553015fa",
+          "url": "https://github.com/sovereignempirex-ux/vanitas-dam/releases/download/v2.0.0/wan2.1-t2v-14b-Q4_K_M.gguf.003"
+        },
+        {
+          "name": "wan2.1-t2v-14b-Q4_K_M.gguf.004",
+          "bytes": 1073741824,
+          "sha256": "6976826a0d2087fb672922a0a6cd24cd8be2c3b6d1d74f74661303bbc765f51c",
+          "url": "https://github.com/sovereignempirex-ux/vanitas-dam/releases/download/v2.0.0/wan2.1-t2v-14b-Q4_K_M.gguf.004"
+        },
+        {
+          "name": "wan2.1-t2v-14b-Q4_K_M.gguf.005",
+          "bytes": 1073741824,
+          "sha256": "9e8280f5dd0856f08dc8502ebe148beda501d0b6fbcd7a045a71471276781957",
+          "url": "https://github.com/sovereignempirex-ux/vanitas-dam/releases/download/v2.0.0/wan2.1-t2v-14b-Q4_K_M.gguf.005"
+        },
+        {
+          "name": "wan2.1-t2v-14b-Q4_K_M.gguf.006",
+          "bytes": 1073741824,
+          "sha256": "e63f83fe7c145569862ba16ca9dea00a4dfd455146d69fed7f2304d5081e72ea",
+          "url": "https://github.com/sovereignempirex-ux/vanitas-dam/releases/download/v2.0.0/wan2.1-t2v-14b-Q4_K_M.gguf.006"
+        },
+        {
+          "name": "wan2.1-t2v-14b-Q4_K_M.gguf.007",
+          "bytes": 1073741824,
+          "sha256": "dd108f259975c7df85cc6782224e149b12a3fff4846a5c55d17258a292ddb2d8",
+          "url": "https://github.com/sovereignempirex-ux/vanitas-dam/releases/download/v2.0.0/wan2.1-t2v-14b-Q4_K_M.gguf.007"
+        },
+        {
+          "name": "wan2.1-t2v-14b-Q4_K_M.gguf.008",
+          "bytes": 1073741824,
+          "sha256": "345acc7c6049d3ec9fa6611b5fa38285a8fc366fb61552d89c87c7af0064974c",
+          "url": "https://github.com/sovereignempirex-ux/vanitas-dam/releases/download/v2.0.0/wan2.1-t2v-14b-Q4_K_M.gguf.008"
+        },
+        {
+          "name": "wan2.1-t2v-14b-Q4_K_M.gguf.009",
+          "bytes": 1073741824,
+          "sha256": "551971ed8df1e6329ffccf7897bfbbbb87cc5896429c42607a173473a0068ac8",
+          "url": "https://github.com/sovereignempirex-ux/vanitas-dam/releases/download/v2.0.0/wan2.1-t2v-14b-Q4_K_M.gguf.009"
+        },
+        {
+          "name": "wan2.1-t2v-14b-Q4_K_M.gguf.010",
+          "bytes": 460905088,
+          "sha256": "6287f61ed36e0fb686395d962f6ba6f518ba3b7601cb5a5962493867fe887218",
+          "url": "https://github.com/sovereignempirex-ux/vanitas-dam/releases/download/v2.0.0/wan2.1-t2v-14b-Q4_K_M.gguf.010"
+        }
+      ]
     },
     {
       "role": "vae",
