@@ -1,0 +1,40 @@
+{
+  "name": "Vanitas DAM",
+  "version": "1.0.0",
+  "base": "Wan-AI/Wan2.1-T2V-1.3B",
+  "components": [
+    {
+      "role": "diffusion",
+      "name": "Wan2.1-T2V-1.3B-Q4_K_M.gguf",
+      "bytes": 982716640,
+      "sha256": "1e22a68152e6c4432524c61c78185efa35e6b305483ceb5fe238b2d51964cea7",
+      "url": "https://huggingface.co/samuelchristlie/Wan2.1-T2V-1.3B-GGUF/resolve/5a512b15fc35d1b67a074cfe55a591be9e9ef9b5/Wan2.1-T2V-1.3B-Q4_K_M.gguf"
+    },
+    {
+      "role": "vae",
+      "name": "wan_2.1_vae.safetensors",
+      "bytes": 253815318,
+      "sha256": "2fc39d31359a4b0a64f55876d8ff7fa8d780956ae2cb13463b0223e15148976b",
+      "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/ddc3310a3aea914622253a6ef0f14b114ef62f3d/split_files/vae/wan_2.1_vae.safetensors"
+    },
+    {
+      "role": "text_encoder",
+      "name": "umt5-xxl-encoder-Q3_K_S.gguf",
+      "bytes": 2858489696,
+      "sha256": "f64f8d6dc4d8a24276df69d0ccea789aae686f7417950a41e6568c30cb478a5c",
+      "url": "https://huggingface.co/city96/umt5-xxl-encoder-gguf/resolve/b535255bee98c2b0a59ea7c0ae2dcd0c6657b3b7/umt5-xxl-encoder-Q3_K_S.gguf"
+    }
+  ],
+  "settings": {
+    "sampler": "euler",
+    "cfg": 5.5,
+    "flow_shift": 3,
+    "steps": 10,
+    "high_detail_steps": 15,
+    "width": 352,
+    "height": 208,
+    "frames": 29,
+    "long_frames": 41,
+    "source_fps": 9
+  }
+}
